@@ -3,8 +3,11 @@
 A sleek Chrome Extension to generate **AI coloring-page prompts** in seconds.  
 Supports **MidJourney, Stable Diffusion, Ideogram, and ChatGPT**.  
 
-![Light mode screenshot](screenshots/light-mode.png)
-![Dark mode screenshot](screenshots/dark-mode.png)
+# Chromabook – AI Coloring Pages Prompt Builder 🎨✨
+
+![Light mode](https://lh3.googleusercontent.com/kPsA2qg9P4J8VosrmD_CJF4cThDr3ojLJo4vfNRj_fCZu93Y7z8IkCSzbMXl0Ojsa7b5TcMa57EQGODu9nEMXV-0k8k=s1280-w1280-h800)  
+![Dark mode](https://lh3.googleusercontent.com/XYG54jJzA1HtHG7jkQ8cUXPBg3n_ZJ2fVQ0nbe476Ssn46deTlG8DTSh64zhuGR3PPkz0mT020-WieVdG5tlUlQx=s1280-w1280-h800)
+
 
 ---
 
@@ -28,7 +31,7 @@ Supports **MidJourney, Stable Diffusion, Ideogram, and ChatGPT**.
 ---
 
 ## 📦 Chrome Web Store
-👉 [Download from Chrome Web Store](#) *(coming soon)*
+👉 (https://chromewebstore.google.com/detail/chromabook-%E2%80%93-ai-coloring/foibidggoiljiiipieedhlopkohocgoi)
 
 ---
 
