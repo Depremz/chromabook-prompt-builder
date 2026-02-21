@@ -1,4 +1,4 @@
-# Chromabook Prompt Builder 🖌️✨
+# Coloring-4kids Prompt Builder 🖌️✨
 
 A sleek Chrome Extension to generate **AI coloring-page prompts** in seconds.  
 Supports **MidJourney, Stable Diffusion, Ideogram, and ChatGPT**.  
@@ -38,7 +38,7 @@ Supports **MidJourney, Stable Diffusion, Ideogram, and ChatGPT**.
 ## 📜 Privacy
 This extension does not collect or transmit personal data.  
 Prompt history and theme settings are stored only in your Chrome account.  
-[Full Privacy Policy](https://chromabook.com/privacy-policy)
+[Full Privacy Policy](https://coloring-4kids.com/privacy-policy)
 
 ---
 
@@ -48,4 +48,4 @@ Pull requests are welcome! Please open an issue first for suggestions or bug rep
 ---
 
 ## 📄 License
-MIT © [Chromabook](https://chromabook.com)
+MIT © [Coloring-4kids](https://coloring-4kids.com)
