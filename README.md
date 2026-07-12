@@ -48,4 +48,4 @@ Pull requests are welcome! Please open an issue first for suggestions or bug rep
 ---
 
 ## 📄 License
-MIT © [Coloring-4kids](https://coloring-4kids.com)
+MIT © [Coloring-4kids](https://coloring.media)
