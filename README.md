@@ -38,7 +38,7 @@ Supports **MidJourney, Stable Diffusion, Ideogram, and ChatGPT**.
 ## 📜 Privacy
 This extension does not collect or transmit personal data.  
 Prompt history and theme settings are stored only in your Chrome account.  
-[Full Privacy Policy](https://coloring-4kids.com/privacy-policy)
+[Full Privacy Policy](https://coloring.media/privacy-policy/)
 
 ---
 
